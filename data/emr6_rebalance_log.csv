@@ -354,3 +354,11 @@
 2026-11-20,IN,REGN,Regeneron Pharmaceuticals,,,,0.15387,pharma_biotech,2.0,0.7444215188448214,0.7092
 2026-11-20,IN,EXR,Extra Space Storage,,,,0.368731,reits_infra_real_assets,3.0,0.7320154745751252,0.5305
 2026-11-20,KEEP,LLY,Eli Lilly,,,,0.23757,pharma_biotech,2.0,0.7444215188448214,0.4973
+2026-11-27,OUT,UPS,UPS,,,,0.239828,transport_logistics_rail,20.0,0.5333690001543213,0.4451
+2026-11-27,OUT,EXR,Extra Space Storage,,,,0.368731,reits_infra_real_assets,7.0,0.7083516666627712,0.5305
+2026-11-27,IN,GILD,Gilead Sciences,,,,0.194083,pharma_biotech,1.0,0.8521929487877583,0.6616
+2026-11-27,IN,WMT,Walmart,,,,0.260093,consumer_retail_offprice_auto,2.0,0.8063366161564117,0.7665
+2026-11-27,IN,LOW,Lowe's,,,,0.16412,consumer_retail_offprice_auto,2.0,0.8063366161564117,0.6536
+2026-11-27,IN,MGNI,Magnite,,,,0.070922,digital_ads_platforms,3.0,0.7954037677590824,0.733
+2026-11-27,KEEP,REGN,Regeneron Pharmaceuticals,,,,0.107302,pharma_biotech,1.0,0.8521929487877583,0.8582
+2026-11-27,KEEP,LLY,Eli Lilly,,,,0.20348,pharma_biotech,1.0,0.8521929487877583,0.6157
