@@ -362,3 +362,15 @@
 2026-11-27,IN,MGNI,Magnite,,,,0.070922,digital_ads_platforms,3.0,0.7954037677590824,0.733
 2026-11-27,KEEP,REGN,Regeneron Pharmaceuticals,,,,0.107302,pharma_biotech,1.0,0.8521929487877583,0.8582
 2026-11-27,KEEP,LLY,Eli Lilly,,,,0.20348,pharma_biotech,1.0,0.8521929487877583,0.6157
+2026-12-04,OUT,REGN,Regeneron Pharmaceuticals,,,,0.107302,pharma_biotech,4.0,0.6084194865313038,0.8582
+2026-12-04,OUT,GILD,Gilead Sciences,,,,0.194083,pharma_biotech,4.0,0.6084194865313038,0.6616
+2026-12-04,OUT,LLY,Eli Lilly,,,,0.20348,pharma_biotech,4.0,0.6084194865313038,0.6157
+2026-12-04,OUT,WMT,Walmart,,,,0.260093,consumer_retail_offprice_auto,8.0,0.5290296966517066,0.7665
+2026-12-04,OUT,LOW,Lowe's,,,,0.16412,consumer_retail_offprice_auto,8.0,0.5290296966517066,0.6536
+2026-12-04,OUT,MGNI,Magnite,,,,0.070922,digital_ads_platforms,11.0,0.4874769508014224,0.733
+2026-12-04,IN,ZS,Zscaler,,,,0.14839,cybersecurity,1.0,0.8513496108986817,0.8364
+2026-12-04,IN,S,SentinelOne,,,,0.14695,cybersecurity,1.0,0.8513496108986817,0.7972
+2026-12-04,IN,PANW,Palo Alto Networks,,,,0.175674,cybersecurity,1.0,0.8513496108986817,0.7087
+2026-12-04,IN,NET,Cloudflare,,,,0.149677,cloud_network_infra,2.0,0.7764539363089935,0.7512
+2026-12-04,IN,FFIV,F5,,,,0.188553,cloud_network_infra,2.0,0.7764539363089935,0.4191
+2026-12-04,IN,PWR,Quanta Services,,,,0.190757,electrical_power_grid,3.0,0.7161585404479633,0.3692

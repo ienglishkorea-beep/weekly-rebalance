@@ -1,71 +1,71 @@
 {
-  "as_of_date": "2026-11-27",
+  "as_of_date": "2026-12-04",
   "positions": [
     {
-      "industry": "pharma_biotech",
+      "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8522,
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
+      "industry_score": 0.8513,
+      "ticker": "ZS",
+      "name": "Zscaler",
       "industry_member_rank": 1,
-      "score": 0.8582,
-      "target_weight": 0.107302,
-      "close": 992.14
+      "score": 0.8364,
+      "target_weight": 0.14839,
+      "close": 296.94
     },
     {
-      "industry": "pharma_biotech",
+      "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8522,
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
+      "industry_score": 0.8513,
+      "ticker": "S",
+      "name": "SentinelOne",
       "industry_member_rank": 2,
-      "score": 0.6616,
-      "target_weight": 0.194083,
-      "close": 177.0
+      "score": 0.7972,
+      "target_weight": 0.14695,
+      "close": 31.89
     },
     {
-      "industry": "pharma_biotech",
+      "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8522,
-      "ticker": "LLY",
-      "name": "Eli Lilly",
-      "industry_member_rank": 4,
-      "score": 0.6157,
-      "target_weight": 0.20348,
-      "close": 1392.38
+      "industry_score": 0.8513,
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "industry_member_rank": 3,
+      "score": 0.7087,
+      "target_weight": 0.175674,
+      "close": 466.61
     },
     {
-      "industry": "consumer_retail_offprice_auto",
+      "industry": "cloud_network_infra",
       "industry_rank": 2,
-      "industry_score": 0.8063,
-      "ticker": "WMT",
-      "name": "Walmart",
+      "industry_score": 0.7765,
+      "ticker": "NET",
+      "name": "Cloudflare",
       "industry_member_rank": 1,
-      "score": 0.7665,
-      "target_weight": 0.260093,
-      "close": 133.13
+      "score": 0.7512,
+      "target_weight": 0.149677,
+      "close": 384.01
     },
     {
-      "industry": "consumer_retail_offprice_auto",
+      "industry": "cloud_network_infra",
       "industry_rank": 2,
-      "industry_score": 0.8063,
-      "ticker": "LOW",
-      "name": "Lowe's",
+      "industry_score": 0.7765,
+      "ticker": "FFIV",
+      "name": "F5",
       "industry_member_rank": 2,
-      "score": 0.6536,
-      "target_weight": 0.16412,
-      "close": 236.46
+      "score": 0.4191,
+      "target_weight": 0.188553,
+      "close": 395.9
     },
     {
-      "industry": "digital_ads_platforms",
+      "industry": "electrical_power_grid",
       "industry_rank": 3,
-      "industry_score": 0.7954,
-      "ticker": "MGNI",
-      "name": "Magnite",
+      "industry_score": 0.7162,
+      "ticker": "PWR",
+      "name": "Quanta Services",
       "industry_member_rank": 1,
-      "score": 0.733,
-      "target_weight": 0.070922,
-      "close": 27.08
+      "score": 0.3692,
+      "target_weight": 0.190757,
+      "close": 654.85
     }
   ]
 }
