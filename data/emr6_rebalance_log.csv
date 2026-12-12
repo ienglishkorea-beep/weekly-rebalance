@@ -374,3 +374,12 @@
 2026-12-04,IN,NET,Cloudflare,,,,0.149677,cloud_network_infra,2.0,0.7764539363089935,0.7512
 2026-12-04,IN,FFIV,F5,,,,0.188553,cloud_network_infra,2.0,0.7764539363089935,0.4191
 2026-12-04,IN,PWR,Quanta Services,,,,0.190757,electrical_power_grid,3.0,0.7161585404479633,0.3692
+2026-12-11,OUT,NET,Cloudflare,,,,0.149677,cloud_network_infra,4.0,0.6448535465646816,0.7512
+2026-12-11,OUT,FFIV,F5,,,,0.188553,cloud_network_infra,4.0,0.6448535465646816,0.4191
+2026-12-11,OUT,PWR,Quanta Services,,,,0.190757,electrical_power_grid,,,0.3692
+2026-12-11,IN,PDD,PDD Holdings,,,,0.189433,internet_commerce_platforms,2.0,0.7020299517867781,0.4774
+2026-12-11,IN,SHOP,Shopify,,,,0.135019,internet_commerce_platforms,2.0,0.7020299517867781,0.4345
+2026-12-11,IN,ZIM,ZIM Integrated Shipping,,,,0.359175,shipping_marine,3.0,0.6885958213672893,0.308
+2026-12-11,KEEP,S,SentinelOne,,,,0.104377,cybersecurity,1.0,0.8590380085998511,0.7795
+2026-12-11,KEEP,ZS,Zscaler,,,,0.093202,cybersecurity,1.0,0.8590380085998511,0.7675
+2026-12-11,KEEP,PANW,Palo Alto Networks,,,,0.118794,cybersecurity,1.0,0.8590380085998511,0.6373

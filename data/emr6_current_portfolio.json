@@ -1,71 +1,71 @@
 {
-  "as_of_date": "2026-12-04",
+  "as_of_date": "2026-12-11",
   "positions": [
     {
       "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8513,
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "industry_member_rank": 1,
-      "score": 0.8364,
-      "target_weight": 0.14839,
-      "close": 296.94
-    },
-    {
-      "industry": "cybersecurity",
-      "industry_rank": 1,
-      "industry_score": 0.8513,
+      "industry_score": 0.859,
       "ticker": "S",
       "name": "SentinelOne",
-      "industry_member_rank": 2,
-      "score": 0.7972,
-      "target_weight": 0.14695,
-      "close": 31.89
+      "industry_member_rank": 1,
+      "score": 0.7795,
+      "target_weight": 0.104377,
+      "close": 31.07
     },
     {
       "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8513,
+      "industry_score": 0.859,
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "industry_member_rank": 2,
+      "score": 0.7675,
+      "target_weight": 0.093202,
+      "close": 257.98
+    },
+    {
+      "industry": "cybersecurity",
+      "industry_rank": 1,
+      "industry_score": 0.859,
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "industry_member_rank": 3,
-      "score": 0.7087,
-      "target_weight": 0.175674,
-      "close": 466.61
+      "industry_member_rank": 4,
+      "score": 0.6373,
+      "target_weight": 0.118794,
+      "close": 439.82
     },
     {
-      "industry": "cloud_network_infra",
+      "industry": "internet_commerce_platforms",
       "industry_rank": 2,
-      "industry_score": 0.7765,
-      "ticker": "NET",
-      "name": "Cloudflare",
+      "industry_score": 0.702,
+      "ticker": "PDD",
+      "name": "PDD Holdings",
       "industry_member_rank": 1,
-      "score": 0.7512,
-      "target_weight": 0.149677,
-      "close": 384.01
+      "score": 0.4774,
+      "target_weight": 0.189433,
+      "close": 91.52
     },
     {
-      "industry": "cloud_network_infra",
+      "industry": "internet_commerce_platforms",
       "industry_rank": 2,
-      "industry_score": 0.7765,
-      "ticker": "FFIV",
-      "name": "F5",
+      "industry_score": 0.702,
+      "ticker": "SHOP",
+      "name": "Shopify",
       "industry_member_rank": 2,
-      "score": 0.4191,
-      "target_weight": 0.188553,
-      "close": 395.9
+      "score": 0.4345,
+      "target_weight": 0.135019,
+      "close": 161.28
     },
     {
-      "industry": "electrical_power_grid",
+      "industry": "shipping_marine",
       "industry_rank": 3,
-      "industry_score": 0.7162,
-      "ticker": "PWR",
-      "name": "Quanta Services",
+      "industry_score": 0.6886,
+      "ticker": "ZIM",
+      "name": "ZIM Integrated Shipping",
       "industry_member_rank": 1,
-      "score": 0.3692,
-      "target_weight": 0.190757,
-      "close": 654.85
+      "score": 0.308,
+      "target_weight": 0.359175,
+      "close": 32.0
     }
   ]
 }
