@@ -1,71 +1,71 @@
 {
-  "as_of_date": "2026-12-17",
+  "as_of_date": "2026-12-24",
   "positions": [
     {
       "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8928,
+      "industry_score": 0.8082,
       "ticker": "S",
       "name": "SentinelOne",
       "industry_member_rank": 1,
-      "score": 0.8999,
-      "target_weight": 0.160294,
-      "close": 32.06
+      "score": 0.7866,
+      "target_weight": 0.151333,
+      "close": 34.57
     },
     {
       "industry": "cybersecurity",
       "industry_rank": 1,
-      "industry_score": 0.8928,
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "industry_member_rank": 2,
-      "score": 0.8137,
-      "target_weight": 0.137309,
-      "close": 268.91
-    },
-    {
-      "industry": "cybersecurity",
-      "industry_rank": 1,
-      "industry_score": 0.8928,
+      "industry_score": 0.8082,
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "industry_member_rank": 3,
-      "score": 0.8052,
-      "target_weight": 0.185482,
-      "close": 465.99
+      "score": 0.6442,
+      "target_weight": 0.179443,
+      "close": 500.95
+    },
+    {
+      "industry": "cybersecurity",
+      "industry_rank": 1,
+      "industry_score": 0.8082,
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "industry_member_rank": 5,
+      "score": 0.5777,
+      "target_weight": 0.156873,
+      "close": 289.42
     },
     {
       "industry": "cloud_network_infra",
       "industry_rank": 2,
-      "industry_score": 0.8159,
-      "ticker": "FFIV",
-      "name": "F5",
-      "industry_member_rank": 1,
-      "score": 0.6242,
-      "target_weight": 0.178359,
-      "close": 441.85
-    },
-    {
-      "industry": "cloud_network_infra",
-      "industry_rank": 2,
-      "industry_score": 0.8159,
+      "industry_score": 0.7665,
       "ticker": "NET",
       "name": "Cloudflare",
       "industry_member_rank": 2,
-      "score": 0.5749,
-      "target_weight": 0.137371,
-      "close": 366.05
+      "score": 0.5518,
+      "target_weight": 0.1336,
+      "close": 396.92
     },
     {
-      "industry": "semicap_eda_ip",
+      "industry": "cloud_network_infra",
+      "industry_rank": 2,
+      "industry_score": 0.7665,
+      "ticker": "FFIV",
+      "name": "F5",
+      "industry_member_rank": 3,
+      "score": 0.5242,
+      "target_weight": 0.169783,
+      "close": 450.1
+    },
+    {
+      "industry": "semiconductor_core",
       "industry_rank": 3,
-      "industry_score": 0.7413,
-      "ticker": "SNPS",
-      "name": "Synopsys",
+      "industry_score": 0.7189,
+      "ticker": "AVGO",
+      "name": "Broadcom",
       "industry_member_rank": 1,
-      "score": 0.4251,
-      "target_weight": 0.201185,
-      "close": 474.32
+      "score": 0.4675,
+      "target_weight": 0.208967,
+      "close": 398.38
     }
   ]
 }
